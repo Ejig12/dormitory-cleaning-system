@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DormClean Manager Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>DormClean</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="manager-dashboard.html">Dashboard</a>
+            <a href="students.html">Students</a>
+            <a href="schedule.html">Schedule</a>
+        </nav>
+
+        <button onclick="window.location.href='login.html'">
+            Logout
+        </button>
+    </header>
+
+    <main class="dashboard">
+
+        <h1>Manager Dashboard</h1>
+
+        <p>Welcome, Dorm Manager!</p>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Cleaning This Week</h3>
+                <h2 id="cleaningCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resting This Week</h3>
+                <h2 id="restingCount">0</h2>
+            </div>
+
+        </section>
+
+        <section class="student-section">
+
+            <h2>Weekly Schedule Overview</h2>
+
+            <p id="weekInformation">
+                Loading schedule...
+            </p>
+
+            <p id="dashboardMessage" aria-live="polite"></p>
+
+        </section>
+
+        <section class="student-section">
+
+            <h2>Registered Students</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Student Name</th>
+                        <th>Room</th>
+                        <th>Group</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="dashboardStudentTable">
+                </tbody>
+            </table>
+
+        </section>
+
+<section class="student-section">
+
+    <h2>Cleaning Completion Tracking</h2>
+
+    <div class="schedule-grid">
+
+        <div class="schedule-card">
+            <h3>Wednesday Cleaning</h3>
+
+            <p id="wednesdayCleaningInfo"></p>
+
+            <p id="wednesdayStatus">
+                Pending
+            </p>
+
+            <button
+                type="button"
+                id="wednesdayCompleteBtn">
+                Mark as Completed
+            </button>
+        </div>
+
+        <div class="schedule-card">
+            <h3>Saturday Cleaning</h3>
+
+            <p id="saturdayCleaningInfo"></p>
+
+            <p id="saturdayStatus">
+                Pending
+            </p>
+
+            <button
+                type="button"
+                id="saturdayCompleteBtn">
+                Mark as Completed
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="student-section">
+
+    <h2>Cleaning History & Reports</h2>
+
+    <p>Review previous cleaning assignments and their completion status.</p>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Day</th>
+                    <th>Group</th>
+                    <th>Assigned Students</th>
+                    <th>Status</th>
+                    <th>Completed On</th>
+                </tr>
+            </thead>
+
+            <tbody id="cleaningHistoryTable">
+            </tbody>
+        </table>
+    </div>
+
+    <p id="historyMessage" aria-live="polite"></p>
+
+</section>
+
+
+
+    </main>
+
+    <script src="js/manager-dashboard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DormClean - Student Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>DormClean</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="manager-dashboard.html">Dashboard</a>
+            <a href="students.html">Students</a>
+            <a href="#">Schedule</a>
+        </nav>
+
+        <a href="login.html" class="login-btn">Logout</a>
+    </header>
+
+    <main class="dashboard">
+
+        <h1>Student Management</h1>
+
+        <p>Register and manage dormitory students.</p>
+
+        <section class="student-section">
+
+            <h2>Register New Student</h2>
+
+            <form id="studentForm">
+
+                <label for="studentName">Full Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <label for="studentId">Student ID</label>
+                <input
+                    type="text"
+                    id="studentId"
+                    placeholder="Example: ST001"
+                    required
+                >
+
+                <label for="roomNumber">Room Number</label>
+                <input
+                    type="text"
+                    id="roomNumber"
+                    placeholder="Example: Room 01"
+                    required
+                >
+
+                <button type="submit">Register Student</button>
+
+            </form>
+
+            <p id="studentMessage" aria-live="polite"></p>
+
+        </section>
+
+        <section class="student-section">
+
+            <h2>Registered Students</h2>
+
+            <p id="studentCount">Students: 0 / 6</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Room</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable"></tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="js/students.js"></script>
+
+</body>
+</html>
