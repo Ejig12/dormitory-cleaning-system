@@ -61,6 +61,16 @@
                     required
                 >
 
+<label for="studentPassword">Password</label>
+<input
+    type="password"
+    id="studentPassword"
+    placeholder="Create a password"
+    required
+    minlength="4"
+>
+
+
                 <button type="submit">Register Student</button>
 
             </form>
@@ -70,6 +80,38 @@
         </section>
 
         <section class="student-section">
+
+<section class="student-section">
+
+    <h2>Reset Forgotten Password</h2>
+
+    <form id="resetPasswordForm">
+
+        <label for="resetStudentId">Student ID</label>
+        <input
+            type="text"
+            id="resetStudentId"
+            placeholder="Enter your Student ID"
+            required
+        >
+
+        <label for="newPassword">New Password</label>
+        <input
+            type="password"
+            id="newPassword"
+            placeholder="Enter a new password"
+            minlength="4"
+            required
+        >
+
+        <button type="submit">Reset Password</button>
+
+    </form>
+
+    <p id="resetMessage" aria-live="polite"></p>
+
+</section>
+
 
             <h2>Registered Students</h2>
 

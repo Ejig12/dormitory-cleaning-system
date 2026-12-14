@@ -5,32 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DormClean Login</title>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
     <div class="login-container">
-
         <h1>DormClean</h1>
         <p>Welcome to Dormitory Cleaning System</p>
 
         <form id="loginForm">
 
-            <label for="role">Select Your Role</label>
-
-            <select id="role" required>
-                <option value="">Choose role</option>
-                <option value="manager">Dorm Manager</option>
-                <option value="student">Student</option>
-            </select>
-
-            <label for="username">Username</label>
+            <label for="username">Student ID</label>
             <input
                 type="text"
                 id="username"
-                placeholder="Enter username"
+                placeholder="Enter your student ID"
                 required
             >
 
@@ -38,16 +27,16 @@
             <input
                 type="password"
                 id="password"
-                placeholder="Enter password"
+                placeholder="Enter your password"
                 required
             >
 
             <button type="submit">Login</button>
-
         </form>
-        <p id="loginMessage" aria-live="polite"></p>
 
+        <p id="loginMessage" aria-live="polite"></p>
     </div>
-<script src="js/login.js"></script>
+
+    <script src="js/login.js"></script>
 </body>
 </html>

@@ -1,5 +1,14 @@
 
+// Protect Manager Dashboard
+const loggedInRole = localStorage.getItem("loggedInRole");
+
+if (loggedInRole !== "manager") {
+    window.location.replace("login.html");
+    throw new Error("Unauthorized access. Manager login required.");
+}
+
 const totalStudents = document.getElementById("totalStudents");
+
 const cleaningCount = document.getElementById("cleaningCount");
 const restingCount = document.getElementById("restingCount");
 
